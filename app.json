@@ -1,4 +1,15 @@
 {
   "name": "AwesomeProject",
-  "displayName": "AwesomeProject"
+  "displayName": "AwesomeProject",
+  "extra": {
+    "eas": {
+      "projectId": "06668955-f8c1-448c-9a9e-9582f3db927b"
+    }
+  },
+  "runtimeVersion": "1.0.0",
+  "updates": {
+    "url": "https://u.expo.dev/06668955-f8c1-448c-9a9e-9582f3db927b"
+  },
+  "android": {},
+  "ios": {}
 }
